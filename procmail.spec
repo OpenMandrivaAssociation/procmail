@@ -26,7 +26,7 @@ Procmail is also the basis for the SmartList mailing list processor.
 find . -type d -exec chmod 755 {} \;
 
 %build
-make CC=gcc CFLAGS0="%{optflags}" LDFLAGS0="%{ldflags}" LOCKINGTEST=. 
+make CC=gcc CFLAGS0="%{optflags} -std=gnu89" LDFLAGS0="%{ldflags}" LOCKINGTEST=. 
 
 %install
 install -d %{buildroot}%{_bindir}
